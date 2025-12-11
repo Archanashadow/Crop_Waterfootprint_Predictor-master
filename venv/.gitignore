@@ -1,0 +1,12 @@
+# Ignore virtual environment
+venv/
+
+# Ignore cache
+__pycache__/
+
+# Ignore large datasets
+*.csv
+*.xls
+
+# Ignore model weights
+*.pkl
